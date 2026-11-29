@@ -1,8 +1,8 @@
-1. OpenAI反诉苹果窃取商业秘密并阻碍竞争
-https://www.ithome.com/1/033/780.htm
+1. 特斯拉拟收购德国机床商Emag
+https://www.ithome.com/1/034/034.htm
 
-2. 联想部分Win11商用电脑预装ChatGPT
-https://www.ithome.com/1/033/777.htm
+2. 黑客利用AI入侵美国大学理事会系统，部分账号信息泄露
+https://www.ithome.com/1/034/039.htm
 
-从安装 Git、VS Code、Claude Code 开始，到用 CC Switch 切换模型、熟悉界面、实战演示与 Tools 工具，一步步上手。
-https://wcno0em1rfbm.feishu.cn/wiki/PO0wwSomfiHv0vkVF1vcnna2nRf
+比较 Undermind、Scite、Consensus、OpenEvidence 的定位与局限，并介绍如何评价检索质量，适合在正式综述前了解工具能帮到哪一步。
+https://wcno0em1rfbm.feishu.cn/wiki/Dkw7wO4nyiDWEfk172wcYp5in4f
