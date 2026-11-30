@@ -1,8 +1,8 @@
-1. 特斯拉拟收购德国机床商Emag
-https://www.ithome.com/1/034/034.htm
+1. 亚马逊拟向企业出售自研AI芯片，打造新业务支柱
+https://www.ithome.com/1/034/264.htm
 
-2. 黑客利用AI入侵美国大学理事会系统，部分账号信息泄露
-https://www.ithome.com/1/034/039.htm
+2. 日本拟修法强制AI企业防范失控风险
+https://www.ithome.com/1/034/152.htm
 
-比较 Undermind、Scite、Consensus、OpenEvidence 的定位与局限，并介绍如何评价检索质量，适合在正式综述前了解工具能帮到哪一步。
-https://wcno0em1rfbm.feishu.cn/wiki/Dkw7wO4nyiDWEfk172wcYp5in4f
+拆解 DeepSeek-V4 技术报告的三条主线——训练稳定性方案、Agent 能力训练体系与自研工程底座，兼顾读懂报告与动手复现的思路。
+https://wcno0em1rfbm.feishu.cn/wiki/IQKTwVpfzi0Hthk3PoXcB3ZWnqg

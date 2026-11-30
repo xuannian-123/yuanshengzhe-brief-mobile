@@ -1,0 +1,8 @@
+1. 亚马逊拟向企业出售自研AI芯片，打造新业务支柱
+https://www.ithome.com/1/034/264.htm
+
+2. 日本拟修法强制AI企业防范失控风险
+https://www.ithome.com/1/034/152.htm
+
+拆解 DeepSeek-V4 技术报告的三条主线——训练稳定性方案、Agent 能力训练体系与自研工程底座，兼顾读懂报告与动手复现的思路。
+https://wcno0em1rfbm.feishu.cn/wiki/IQKTwVpfzi0Hthk3PoXcB3ZWnqg
