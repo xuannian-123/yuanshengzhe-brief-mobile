@@ -1,8 +1,8 @@
-1. 苹果指控OpenAI窃取481项商业机密
-https://www.ithome.com/1/034/783.htm
+1. OpenAI预计今年现金消耗达450亿美元
+https://www.jiemian.com/article/15397496.html
 
-2. 穆迪：美国六大云服务商明年AI支出或超1万亿美元
-https://www.jiemian.com/article/15393144.html
+2. 智元机器人完成数十亿元融资，估值超600亿元
+https://www.yicai.com/news/103463262.html
 
-这篇收录二十五个超现实视觉实验，从不可能空间到情绪、时间隐喻和局部异常，适合练习把抽象想法变成画面。
-https://wcno0em1rfbm.feishu.cn/wiki/Kn81wv3EOiVukVkEpu5c31r1n9g
+这篇整理 WorkBuddy 的安装、模型选择与基础操作，适合想先把工具跑起来、再尝试日常任务的同学。
+https://wcno0em1rfbm.feishu.cn/wiki/PuBgwL1EoiiLOVkHHR7cWFdonWd

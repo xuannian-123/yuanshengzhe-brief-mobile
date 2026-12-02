@@ -1,0 +1,8 @@
+1. OpenAI预计今年现金消耗达450亿美元
+https://www.jiemian.com/article/15397496.html
+
+2. 智元机器人完成数十亿元融资，估值超600亿元
+https://www.yicai.com/news/103463262.html
+
+这篇整理 WorkBuddy 的安装、模型选择与基础操作，适合想先把工具跑起来、再尝试日常任务的同学。
+https://wcno0em1rfbm.feishu.cn/wiki/PuBgwL1EoiiLOVkHHR7cWFdonWd
