@@ -1,8 +1,8 @@
-1. 谷歌内部路线图显示搜索将升级为个人知识AI管家
-https://www.ithome.com/1/036/070.htm
+1. OpenAI称ChatGPT周活用户超12亿，付费用户破亿
+https://www.ithome.com/1/036/242.htm
 
-2. 谷歌拟投170亿美元在佐治亚州新建数据中心园区
-https://www.ithome.com/1/036/062.htm
+2. Anthropic上市为加州带来10亿美元税收
+https://www.ithome.com/1/036/699.htm
 
-依据 Zotero 文档，介绍高亮、批注、从批注创建笔记，以及通过引用回到 PDF 上下文的方法，适合把零散阅读整理成有出处的主题笔记。
-https://wcno0em1rfbm.feishu.cn/wiki/PhAowEgm5ieXc5kFQf8cNpswn6e
+围绕视觉—语言—动作模型与世界动作模型的争论，梳理物理泛化难点，以及不同技术路线的取舍。
+https://wcno0em1rfbm.feishu.cn/wiki/C8bTwIPHNiINoXkbrUac7SEQnud
