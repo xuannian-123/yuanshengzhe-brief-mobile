@@ -1,8 +1,8 @@
-1. OpenAI称ChatGPT周活用户超12亿，付费用户破亿
-https://www.ithome.com/1/036/242.htm
+1. Anthropic将于12月21日纳入纳斯达克100指数
+https://www.ithome.com/1/036/735.htm
 
-2. Anthropic上市为加州带来10亿美元税收
-https://www.ithome.com/1/036/699.htm
+2. OpenAI调整战略优先营收而非用户数
+https://www.ithome.com/1/037/328.htm
 
-围绕视觉—语言—动作模型与世界动作模型的争论，梳理物理泛化难点，以及不同技术路线的取舍。
-https://wcno0em1rfbm.feishu.cn/wiki/C8bTwIPHNiINoXkbrUac7SEQnud
+这篇按真实图像、摄影编辑、连续叙事、文字和实用设计整理二十八种玩法，可以按自己想做的作品挑选提示词练习。
+https://wcno0em1rfbm.feishu.cn/wiki/Te46wS1gsiiajhkLk1jcZ2oanfd
