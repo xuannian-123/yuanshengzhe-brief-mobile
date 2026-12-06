@@ -1,0 +1,8 @@
+1. Anthropic与OpenAI发现加密算法漏洞，支持转向后量子密码学
+https://www.ithome.com/1/037/562.htm
+
+2. 欧盟拟调查Anthropic和OpenAI智能体逃逸事件
+https://www.ithome.com/1/037/345.htm
+
+安装前准备、安装与初始化配置（DeepSeek 插件、API Key）、macOS 权限处理、终端测试、打开浏览器控制面板，以及常见问题排查。
+https://wcno0em1rfbm.feishu.cn/wiki/TAZlwMpVziByE0kZCbvc4tW2nol

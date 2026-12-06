@@ -1,8 +1,8 @@
-1. Anthropic将于12月21日纳入纳斯达克100指数
-https://www.ithome.com/1/036/735.htm
+1. Anthropic与OpenAI发现加密算法漏洞，支持转向后量子密码学
+https://www.ithome.com/1/037/562.htm
 
-2. OpenAI调整战略优先营收而非用户数
-https://www.ithome.com/1/037/328.htm
+2. 欧盟拟调查Anthropic和OpenAI智能体逃逸事件
+https://www.ithome.com/1/037/345.htm
 
-这篇按真实图像、摄影编辑、连续叙事、文字和实用设计整理二十八种玩法，可以按自己想做的作品挑选提示词练习。
-https://wcno0em1rfbm.feishu.cn/wiki/Te46wS1gsiiajhkLk1jcZ2oanfd
+安装前准备、安装与初始化配置（DeepSeek 插件、API Key）、macOS 权限处理、终端测试、打开浏览器控制面板，以及常见问题排查。
+https://wcno0em1rfbm.feishu.cn/wiki/TAZlwMpVziByE0kZCbvc4tW2nol
