@@ -1,8 +1,8 @@
-1. 蓝色起源获超100亿美元融资估值约1400亿美元
-https://www.ithome.com/1/038/249.htm
+1. 三星宣布以145亿美元收购Modexus
+https://www.ithome.com/1/038/964.htm
 
-2. 英伟达微软OpenAI联手Notion推动AI智能体数据互通
-https://www.ithome.com/1/038/330.htm
+2. 字节跳动调整架构，CEO兼任大模型负责人
+https://www.ithome.com/1/038/841.htm
 
-这篇比较视频生成与视觉语言模型配合的三种方法，介绍如何把判断反馈用于视频优化，帮助理解让生成结果遵循规则的研究思路。
-https://wcno0em1rfbm.feishu.cn/wiki/AX5ywvBQriwipzkT3mscoXhwnMi
+这篇通过二十二个案例练习尺度与材质变化、多格叙事、多主体构图和跨媒介一致性，适合想尝试复杂视觉创意的同学。
+https://wcno0em1rfbm.feishu.cn/wiki/ZxxQw3PC4iGcVTkRWd4cLotknwb
