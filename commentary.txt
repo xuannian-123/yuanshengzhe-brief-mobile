@@ -1,8 +1,8 @@
-1. 微软称AI智能体使用人类无法理解语言交流，呼吁监管
-https://www.ithome.com/1/039/095.htm
+1. DeepSeek寻求2500亿美元估值，拟春节前递交IPO申请
+https://www.ithome.com/1/040/041.htm
 
-2. OpenRouter平台开源模型份额反超闭源，中国厂商占主导
-https://www.ithome.com/1/039/226.htm
+2. OpenAI扩充IPO筹备团队，新岗位最高薪酬32.5万美元
+https://www.ithome.com/1/040/211.htm
 
-这页提供 Treawork 的邀请入口和视频教程，可以对照视频了解工具操作。
-https://wcno0em1rfbm.feishu.cn/wiki/Fki1wbJifiIYCJkJ8SHciNJcnob
+依据微信公众号「程序员小灰」的入门教程，介绍 Obsidian 的安装与核心功能、插件、Web Clipper 剪藏、PicGo 图床、坚果云同步。
+https://wcno0em1rfbm.feishu.cn/wiki/T0KvwxcJziZtrJkD6P8cnz3znAc
