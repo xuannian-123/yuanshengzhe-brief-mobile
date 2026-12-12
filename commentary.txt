@@ -1,8 +1,8 @@
-1. DeepSeek寻求2500亿美元估值，拟春节前递交IPO申请
-https://www.ithome.com/1/040/041.htm
+1. OpenAI发布GPT-6.3 Astra，支持原生音视频理解
+https://www.ithome.com/1/040/785.htm
 
-2. OpenAI扩充IPO筹备团队，新岗位最高薪酬32.5万美元
-https://www.ithome.com/1/040/211.htm
+2. OpenAI在华首家子公司“奥链”成立
+https://www.ithome.com/1/040/454.htm
 
-依据微信公众号「程序员小灰」的入门教程，介绍 Obsidian 的安装与核心功能、插件、Web Clipper 剪藏、PicGo 图床、坚果云同步。
-https://wcno0em1rfbm.feishu.cn/wiki/T0KvwxcJziZtrJkD6P8cnz3znAc
+借助 AI 问答比较就业、国内升学、海外升学、海外就业、考公与创业等方向，提供 skill 版与提示词版两种用法，可自由选择；作者同时注明结论仅供参考。
+https://wcno0em1rfbm.feishu.cn/wiki/Gug4wMnIJimJTLkht2ocVqzsnKc
