@@ -1,8 +1,8 @@
-1. 韩国总统官宣“全民AI”上线，基于本土模型免费使用
-https://www.ithome.com/1/041/841.htm
+1. 英伟达为甲骨文AI基建提供157亿美元融资额度
+https://www.ithome.com/1/042/533.htm
 
-2. OpenAI计划得州建数据中心，单座投资至少40亿美元
-https://www.ithome.com/1/041/779.htm
+2. 甲骨文提前交付OpenAI数据中心，部署45.5万颗GB200芯片
+https://www.ithome.com/1/042/490.htm
 
-以双语对照阅读为核心的翻译工具，网页中保留原文并显示译文，也支持论文、PDF、电子书与视频字幕，适合经常查阅外文资料、需要随时核对原意的人。
-https://wcno0em1rfbm.feishu.cn/wiki/LLf0wGhEAipXupkNHnjcBB3dnrf
+用 STAR 原则梳理成就事件提炼能力内核，再让 AI 初推 30 个适配职业、迭代收敛方向、评估落地可行性与行业趋势，最后生成 6 个月能力提升计划。
+https://wcno0em1rfbm.feishu.cn/wiki/EHz8wJO3RiNByckNpVrcq3rSn2O
