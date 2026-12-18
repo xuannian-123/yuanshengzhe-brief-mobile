@@ -1,0 +1,8 @@
+1. FTC起诉谷歌违规向儿童推广Gemini
+https://www.ithome.com/1/043/810.htm
+
+2. 英伟达承诺维持Hugging Face中立性
+https://www.ithome.com/1/043/806.htm
+
+常用 API（DeepSeek、GLM、Kimi）与充值方式、中转站推荐，以及 CC Switch 安装与添加自己的模型厂商。
+https://wcno0em1rfbm.feishu.cn/wiki/Gm0owOQfWibc8skPM8Qc3Vfnnrd
