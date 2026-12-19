@@ -1,0 +1,8 @@
+1. OpenAI发布影响力报告，周活超12亿
+https://www.ithome.com/1/044/217.htm
+
+2. CounterPoint：Anthropic Q3全球大模型营收份额4…
+https://www.ithome.com/1/044/058.htm
+
+面向科研新手的实操教程，把腾讯混元 Hunyuan-MT-7B 免费接入 Zotero 翻译插件，逐步完成注册、创建 API Key 与插件配置。
+https://wcno0em1rfbm.feishu.cn/wiki/WRMsw3YkRiXAeFkUO6AcSVENnMc
