@@ -1,8 +1,8 @@
-1. OpenAI发布影响力报告，周活超12亿
-https://www.ithome.com/1/044/217.htm
+1. 高通完成收购aiMotive扩充自动驾驶技术
+https://www.ithome.com/1/044/529.htm
 
-2. CounterPoint：Anthropic Q3全球大模型营收份额4…
-https://www.ithome.com/1/044/058.htm
+2. 罗宾汉将智能体交易功能接入ChatGPT等平台
+https://www.jiemian.com/article/15466937.html
 
-面向科研新手的实操教程，把腾讯混元 Hunyuan-MT-7B 免费接入 Zotero 翻译插件，逐步完成注册、创建 API Key 与插件配置。
-https://wcno0em1rfbm.feishu.cn/wiki/WRMsw3YkRiXAeFkUO6AcSVENnMc
+回到「工作创造价值、价值由人定义」的本质，用两个问题自检——人不可替代的价值是什么、新价值下如何规划发展，再用「AI+X」思路把个人优势与 AI 结合。
+https://wcno0em1rfbm.feishu.cn/wiki/Ym1lwJU3HiGomkk2XhbcCVWFnMg
