@@ -1,8 +1,8 @@
-1. OpenAI融资谈判遇阻，贷款期限被要求缩短至三年
-https://www.ithome.com/1/044/808.htm
+1. 欧盟统一审查英伟达收购Hugging Face
+https://www.ithome.com/1/045/365.htm
 
-2. 美国AI付费家庭占比年内翻番，超六成选择ChatGPT
-https://www.ithome.com/1/044/691.htm
+2. DeepSeek 拟推按量计费付费功能
+https://www.ithome.com/1/045/360.htm
 
-通过 Adobe Firefly 的配乐、旁白和音效试用，比较三类声音任务的修改过程与检查标准。
-https://wcno0em1rfbm.feishu.cn/wiki/DnavwG0KsiJnaJk1P0xcdDKgnWb
+这篇介绍腾讯混元小型翻译模型的手机离线运行方案，并整理量化方法与评测对比，适合想了解本地翻译工具的同学。
+https://wcno0em1rfbm.feishu.cn/wiki/EXw8wIHRwiw46lkrb5ZcRJd0nQb
