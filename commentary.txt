@@ -1,8 +1,8 @@
-1. 欧盟统一审查英伟达收购Hugging Face
-https://www.ithome.com/1/045/365.htm
+1. OpenAI发布GPT-Ada，两周生成1.8GB虚幻引擎3D游戏
+https://www.ithome.com/1/045/716.htm
 
-2. DeepSeek 拟推按量计费付费功能
-https://www.ithome.com/1/045/360.htm
+2. GPT-Ada展现强机器人操作能力，冲击具身智能行业
+https://www.yicai.com/news/103502265.html
 
-这篇介绍腾讯混元小型翻译模型的手机离线运行方案，并整理量化方法与评测对比，适合想了解本地翻译工具的同学。
-https://wcno0em1rfbm.feishu.cn/wiki/EXw8wIHRwiw46lkrb5ZcRJd0nQb
+按照片、扫描 PDF 和复杂表格选择识别入口，再回到原图检查中文、数字与行列。
+https://wcno0em1rfbm.feishu.cn/wiki/CsEuw4uTXiZYtAkAwluctgrjnRf
