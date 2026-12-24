@@ -1,8 +1,8 @@
-1. OpenAI发布GPT-Ada，两周生成1.8GB虚幻引擎3D游戏
-https://www.ithome.com/1/045/716.htm
+1. 英伟达2026年投资超700亿美元
+https://www.ithome.com/1/046/558.htm
 
-2. GPT-Ada展现强机器人操作能力，冲击具身智能行业
-https://www.yicai.com/news/103502265.html
+2. OpenAI预计2027年算力支出至少900亿美元
+https://www.ithome.com/1/046/613.htm
 
-按照片、扫描 PDF 和复杂表格选择识别入口，再回到原图检查中文、数字与行列。
-https://wcno0em1rfbm.feishu.cn/wiki/CsEuw4uTXiZYtAkAwluctgrjnRf
+记录 Suno Studio 中筛选、保留、替换和重组分轨的实践，适合学习如何把生成结果整理成音乐草稿。
+https://wcno0em1rfbm.feishu.cn/wiki/ZcO7wZQtRiLMMwk8bxfcg0lJnkf

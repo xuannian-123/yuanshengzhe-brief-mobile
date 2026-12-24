@@ -1,0 +1,8 @@
+1. 英伟达2026年投资超700亿美元
+https://www.ithome.com/1/046/558.htm
+
+2. OpenAI预计2027年算力支出至少900亿美元
+https://www.ithome.com/1/046/613.htm
+
+记录 Suno Studio 中筛选、保留、替换和重组分轨的实践，适合学习如何把生成结果整理成音乐草稿。
+https://wcno0em1rfbm.feishu.cn/wiki/ZcO7wZQtRiLMMwk8bxfcg0lJnkf
