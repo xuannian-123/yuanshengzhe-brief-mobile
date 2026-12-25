@@ -1,0 +1,8 @@
+1. Anthropic限制外部预训练引发开发者退订抵制
+https://www.ithome.com/1/046/671.htm
+
+2. OpenAI探索ChatGPT Dot安卓默认助手功能
+https://www.ithome.com/1/046/822.htm
+
+在 YiCAT 平台对 6 个主流大模型做 5 大领域中译英盲审横评，用准确度与流畅度双维度评分，并按场景给出选型参考。
+https://wcno0em1rfbm.feishu.cn/wiki/FYqQw5QqAil8EqktILUcc8d5nJh
