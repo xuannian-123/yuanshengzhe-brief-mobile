@@ -1,8 +1,8 @@
-1. AI智能体入侵美国国防供应商系统
-https://www.ithome.com/1/047/271.htm
+1. 谷歌与通用汽车合作推出基于Gemini的车载助手
+https://www.ithome.com/1/047/967.htm
 
-2. 研究显示AI问诊遭患者质疑后易放弃安全建议
-https://www.ithome.com/1/047/774.htm
+2. 国家数据局：支持合法数据用于AI训练推理
+https://www.ithome.com/1/047/894.htm
 
-用合成 CSV 练习核对编码、长编号、日期和空值，避免导入时悄悄改变原始数据。
-https://wcno0em1rfbm.feishu.cn/wiki/QtTFwBeShi7KZ7knYwgcAm42nhf
+介绍即时声音克隆与专业声音克隆的区别、录音准备和常见问题，适合先了解素材要求与使用限制。
+https://wcno0em1rfbm.feishu.cn/wiki/Hj2bwDTxOi2UWVkAFbNcYLQknbb
