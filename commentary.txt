@@ -1,8 +1,8 @@
-1. 谷歌与通用汽车合作推出基于Gemini的车载助手
-https://www.ithome.com/1/047/967.htm
+1. 多家支付机构银企直联端口遭AI辅助黑客攻击
+https://www.ithome.com/1/048/264.htm
 
-2. 国家数据局：支持合法数据用于AI训练推理
-https://www.ithome.com/1/047/894.htm
+2. 英国网安团队因AI黑客攻击过载拒接求助
+https://www.ithome.com/1/048/215.htm
 
-介绍即时声音克隆与专业声音克隆的区别、录音准备和常见问题，适合先了解素材要求与使用限制。
-https://wcno0em1rfbm.feishu.cn/wiki/Hj2bwDTxOi2UWVkAFbNcYLQknbb
+对 ChatGPT Translate 的第一手实测，与谷歌翻译正面对比质量、速度与公式处理，并体验四个译后编辑模板；结论是质量基本持平，取代传统机翻仍需时日。
+https://wcno0em1rfbm.feishu.cn/wiki/U7y7wC40Oifne2kcC36cPzovngo
