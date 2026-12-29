@@ -1,8 +1,8 @@
-1. 多家支付机构银企直联端口遭AI辅助黑客攻击
-https://www.ithome.com/1/048/264.htm
+1. 中国大模型调用量连续35周居首
+https://www.yicai.com/news/103510391.html
 
-2. 英国网安团队因AI黑客攻击过载拒接求助
-https://www.ithome.com/1/048/215.htm
+2. OpenAI GPT-6.3 Astra登顶Arena综合榜
+https://www.ithome.com/1/048/501.htm
 
-对 ChatGPT Translate 的第一手实测，与谷歌翻译正面对比质量、速度与公式处理，并体验四个译后编辑模板；结论是质量基本持平，取代传统机翻仍需时日。
-https://wcno0em1rfbm.feishu.cn/wiki/U7y7wC40Oifne2kcC36cPzovngo
+参考零售数据案例，了解如何让 ChatGPT 检查数据、合并文件并解释处理过程。
+https://wcno0em1rfbm.feishu.cn/wiki/O4igwTojrilZt0kxpPjcOr9Knph

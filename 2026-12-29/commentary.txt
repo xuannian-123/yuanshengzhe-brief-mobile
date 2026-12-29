@@ -1,0 +1,8 @@
+1. 中国大模型调用量连续35周居首
+https://www.yicai.com/news/103510391.html
+
+2. OpenAI GPT-6.3 Astra登顶Arena综合榜
+https://www.ithome.com/1/048/501.htm
+
+参考零售数据案例，了解如何让 ChatGPT 检查数据、合并文件并解释处理过程。
+https://wcno0em1rfbm.feishu.cn/wiki/O4igwTojrilZt0kxpPjcOr9Knph
