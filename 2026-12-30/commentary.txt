@@ -1,0 +1,8 @@
+1. 美国四州起诉OpenAI等AI公司安全隐患
+https://www.ithome.com/1/049/045.htm
+
+2. 谷歌承认Gemini 4模型代码被盗，FBI介入调查
+https://www.ithome.com/1/049/450.htm
+
+用 n8n 串联转录、说话人区分、摘要与配音，并复盘格式、长音频和人名处理中的问题。
+https://wcno0em1rfbm.feishu.cn/wiki/Ns5Iwpy6ziniELkVi7ncYnj4n8J

@@ -1,8 +1,8 @@
-1. 中国大模型调用量连续35周居首
-https://www.yicai.com/news/103510391.html
+1. 美国四州起诉OpenAI等AI公司安全隐患
+https://www.ithome.com/1/049/045.htm
 
-2. OpenAI GPT-6.3 Astra登顶Arena综合榜
-https://www.ithome.com/1/048/501.htm
+2. 谷歌承认Gemini 4模型代码被盗，FBI介入调查
+https://www.ithome.com/1/049/450.htm
 
-参考零售数据案例，了解如何让 ChatGPT 检查数据、合并文件并解释处理过程。
-https://wcno0em1rfbm.feishu.cn/wiki/O4igwTojrilZt0kxpPjcOr9Knph
+用 n8n 串联转录、说话人区分、摘要与配音，并复盘格式、长音频和人名处理中的问题。
+https://wcno0em1rfbm.feishu.cn/wiki/Ns5Iwpy6ziniELkVi7ncYnj4n8J
