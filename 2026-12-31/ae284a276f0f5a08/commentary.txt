@@ -1,0 +1,8 @@
+1. 谷歌承认两款最强Gemini 4模型被盗，FBI介入调查
+https://www.ithome.com/1/050/071.htm
+
+2. 《纽约时报》曝SpaceX利用Anthropic模型训练Grok
+https://www.ithome.com/1/050/073.htm
+
+作者复盘两年的迭代路径，从手写提示词到 Agent 自动分块、并行翻译与审校，并沉淀出「提示词即代码」等工程原则。
+https://wcno0em1rfbm.feishu.cn/wiki/OZUCwTQ9Di8GkSktf6fcS65Cn7c
