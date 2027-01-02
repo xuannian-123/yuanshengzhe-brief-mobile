@@ -1,0 +1,8 @@
+1. 韩国12月半导体出口首破700亿美元
+https://www.ithome.com/1/050/773.htm
+
+2. 中国移动拟采购1.1万张阿里平头哥AI加速卡
+https://www.ithome.com/1/050/796.htm
+
+整理 n8n 官方关于助手创建、模型与工具配置、预览测试和发布管理的说明，适合理解助手与固定工作流的配合。
+https://wcno0em1rfbm.feishu.cn/wiki/GiLdw7esNiRNgKkz3RacDy9gnNe
